@@ -190,7 +190,7 @@ gh repo create realtime-financial-hpc --public --source=. --remote=origin --push
 Use `--private` instead of `--public` if you want a private repository. For an existing GitHub repository, initialize and commit as above, then connect and push:
 
 ```powershell
-git remote add origin https://github.com/MuhammadAsad29/Live Financial Distributed Heatmap & HPC System.git
+git remote add origin https://github.com/MuhammadAsad29/Live-Financial-Distributed-Heatmap-&-HPC-System.git
 git push -u origin main
 ```
 
