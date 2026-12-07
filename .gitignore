@@ -1,0 +1,13 @@
+target/
+out/
+.idea/
+.vs/
+.github/modernize/
+
+*.class
+*.user
+*.suo
+*.obj
+*.pdb
+*.exe
+*.dll
